@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #333;
+}
+
+/* Encabezado */
+.header {
+    background-color: #b30000; /* rojo oscuro */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    flex-wrap: wrap;
+}
+
+.header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Buscador */
+.buscador {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+
+.buscador input {
+    padding: 10px;
+    width: 60%;
+    max-width: 400px;
+    border: 2px solid #b30000;
+    border-radius: 5px;
+}
+
+.buscador button {
+    padding: 10px 15px;
+    background-color: #b30000;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buscador button:hover {
+    background-color: #800000;
+}
+
+/* Menú de platos */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+    gap: 20px;
+}
+
+.plato {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.plato:hover {
+    transform: scale(1.05);
+}
+
+.plato h2 {
+    color: #b30000;
+    margin-bottom: 8px;
+}
+
+/* Pie de página */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.footer a {
+    color: #b30000;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Formulario reservas */
+.reservas {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.reservas h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.reservas label {
+    display: block;
+    margin-top: 10px;
+}
+
+.reservas input, .reservas button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.reservas button {
+    background-color: #b30000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.reservas button:hover {
+    background-color: #800000;
+}
+
+/* Página de portada */
+.portada {
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.portada h1 {
+    margin-bottom: 20px;
+}
+
+/* Contacto */
+.contacto {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.detalle-plato {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.detalle-plato h1 {
+  margin-bottom: 20px;
+  color: #b30000;
+}
+
+.btn-carrito {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #b30000; /* o #ff4b4b */
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-carrito:hover {
+  background-color: #800000; /* o #e03f3f */
+}
+
+
+.detalle-plato img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Y también las reglas para los links en los platos */
+.plato a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.plato a:hover {
+  text-decoration: underline;
+  color: #b30000;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-container label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.form-container input,
+.form-container select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1.5px solid #ff4b4b;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+.form-container button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #ff4b4b;
+  border: none;
+  color: white;
+  width: 100%;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-container button:hover {
+  background-color: #e03f3f;
+}
+

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formulario de Pedido - Restaurante Sabores</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">🍽 Restaurante Sabores</div>
+  <nav class="nav">
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="reservas.html">Reservas</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<section class="form-container">
+  <h2>Formulario de pedido</h2>
+  <form id="pedidoForm">
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" name="nombre" required />
+
+    <label for="direccion">Dirección de entrega:</label>
+    <input type="text" id="direccion" name="direccion" required />
+
+    <label for="telefono">Telefono de contacto:</label>
+    <input type="text" id="telefono" name="telefono" required />
+
+    <label for="pago">Método de pago:</label>
+    <select id="pago" name="pago" required>
+      <option value="">Selecciona un método</option>
+      <option value="tarjeta">Datafono</option>
+      <option value="efectivo">Efectivo</option>
+      <option value="paypal">Pse</option>
+    </select>
+
+    <button type="submit">Enviar pedido</button>
+  </form>
+</section>
+
+<script>
+  const form = document.getElementById('pedidoForm');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();  
+    alert('¡Tu pedido va en camino! 🚚🍽️');
+    form.reset();        
+  });
+</script>
+
+</body>
+</html>

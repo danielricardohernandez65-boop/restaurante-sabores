@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Detalle del plato - Restaurante Sabores</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">🍽 Restaurante Sabores</div>
+  <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<main class="detalle-plato" id="detallePlato">
+  <!-- Aquí se cargará el contenido -->
+</main>
+
+<footer class="footer">
+  <p>© 2025 Restaurante Sabores | Todos los derechos reservados</p>
+</footer>
+
+<script>
+  // Objeto con los datos de cada plato
+  const platos = {
+    hamburguesa: {
+      titulo: "Hamburguesa",
+      img: "img/hamburguesa.jpg", 
+      desc: "Pan artesanal, carne jugosa y vegetales frescos. ¡El clásico que nunca falla!"
+      
+    },
+    pizza: {
+      titulo: "Pizza",
+      img: "img/pizza.jpg", 
+      desc: "Masa fina, salsa de tomate y queso derretido, ideal para compartir."
+    },
+    ensalada: {
+      titulo: "Ensalada",
+      img: "img/ensalada.jpg", 
+      desc: "Mezcla fresca de vegetales con aceite de oliva y limón."
+    },
+    pasta: {
+      titulo: "Pasta",
+      img: "img/pasta.jpg", 
+      desc: "Pasta al dente con salsa boloñesa casera."
+    },
+    sopa: {
+      titulo: "Sopa",
+      img: "img/sopa.jpg", 
+      desc: "Caldo caliente con verduras y especias."
+    },
+    bebidas: {
+      titulo: "Bebidas",
+      img: "img/gaseo.jpg", 
+      desc: "refrecante, endulzante y gaseosos sabores para que pruebes el que mas prefieras"
+    },
+    postres: {
+      titulo: "Postres",
+      img: "img/postre.jpg", 
+      desc: "Bizcochos suaves y helados artesanales para endulzar tu día."
+    }
+  };
+
+  // Función para obtener parámetro de URL
+  function getParametro(param) {
+    const urlParams = new URLSearchParams(window.location.search);
+    return urlParams.get(param);
+  }
+
+  const platoSeleccionado = getParametro('plato');
+
+  const contenedor = document.getElementById('detallePlato');
+
+  if(platoSeleccionado && platos[platoSeleccionado]) {
+    const plato = platos[platoSeleccionado];
+    contenedor.innerHTML = `
+      <h1>${plato.titulo}</h1>
+      <img src="${plato.img}" alt="${plato.titulo}" />
+      <p>${plato.desc}</p>
+      <a href="carrito.html" class="btn-carrito">Añadir al carrito</a>
+
+    `;
+  } else {
+    contenedor.innerHTML = `<p>Lo sentimos, no encontramos ese plato.</p>`;
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Restaurante Sabores - Menú</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">🍽 Restaurante Sabores</div>
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section class="buscador">
+    <input type="text" id="search" placeholder="Buscar plato..." />
+    <button id="searchBtn">🔍</button>
+</section>
+
+<main class="menu" id="menu">
+    <article class="plato">
+        <a href="detalle.html?plato=hamburguesa">
+            <h2>Hamburguesa</h2>
+            <p>Tienes hambre? no lo dudes ven y gozalo</p>
+        </a>
+    </article>
+    <article class="plato">
+        <a href="detalle.html?plato=pizza">
+            <h2>Pizza</h2>
+            <p>se te antoja algo de queso? ven y queseate.</p>
+        </a>
+    </article>
+    <article class="plato">
+        <a href="detalle.html?plato=ensalada">
+            <h2>Ensalada</h2>
+            <p>modo fitnes? ven y has dieta</p>
+        </a>
+    </article>
+    <article class="plato">
+        <a href="detalle.html?plato=pasta">
+            <h2>Pasta</h2>
+            <p>te sientes italiano? ven y prueba la boloñesa</p>
+        </a>
+    </article>
+    <article class="plato">
+        <a href="detalle.html?plato=sopa">
+            <h2>Sopa</h2>
+            <p>quieres algo lijero? ven y come rela</p>
+        </a>
+    </article>
+    <article class="plato">
+        <a href="detalle.html?plato=bebidas">
+            <h2>Bebidas</h2>
+            <p>andas con sed? ven y refrescate</p>
+        </a>
+    </article>
+    <article class="plato">
+        <a href="detalle.html?plato=postres">
+            <h2>Postres</h2>
+            <p>uno al año no hace daño.</p>
+        </a>
+    </article>
+</main>
+
+<footer class="footer">
+    <p>© 2025 Restaurante Sabores | Todos los derechos reservados</p>
+    <p>
+        Síguenos: 
+        <a href="https://www.facebook.com" target="_blank">Facebook</a> | 
+        <a href="https://www.instagram.com" target="_blank">Instagram</a> | 
+        <a href="https://wa.me/1234567890" target="_blank">WhatsApp</a>
+    </p>
+</footer>
+
+<script>
+    const searchInput = document.getElementById('search');
+    const searchBtn = document.getElementById('searchBtn');
+    const platos = document.querySelectorAll('.plato');
+
+    function filtrarPlatos() {
+        const searchTerm = searchInput.value.toLowerCase();
+        platos.forEach(plato => {
+            const nombre = plato.querySelector('h2').textContent.toLowerCase();
+            plato.style.display = nombre.includes(searchTerm) ? 'block' : 'none';
+        });
+    }
+
+    searchInput.addEventListener('input', filtrarPlatos);
+    searchBtn.addEventListener('click', filtrarPlatos);
+</script>
+
+</body>
+</html>
